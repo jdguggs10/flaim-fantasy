@@ -1,6 +1,6 @@
 {
-  "source_commit": "9a93c11f19f53515883ef824d5bd0b4cd86e7de7",
-  "managed_hash": "ea60b1e6bd5c252a2472a19d3b3fb74f02e83af5604e4c18e7af13a3c7d35582",
+  "source_commit": "91e8cedbeff282c2076eb283644ef8581835d446",
+  "managed_hash": "3fc787eb839c205cde7325dcf6a9f20572120fe28fc62b5e46db6fe4b7dd9f5e",
   "managed_paths": [
     ".agents/skills",
     ".claude-plugin",
