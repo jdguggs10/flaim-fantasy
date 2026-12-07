@@ -1,6 +1,22 @@
 # Chat evaluation
 
-Install the skill folder as described in the [community README](../README.md). In a test chat, provide the synthetic tool responses below through a test Flaim connector or replay them as tool results. Start each case in a fresh chat. The quotes and identities are fabricated.
+## Offline tool contract
+
+From the repository root, run the following with Python 3.9 or newer and `jsonschema` installed.
+
+```sh
+python3 -m pip install jsonschema
+python3 community/dynasty-trade-review/replay.py
+python3 community/dynasty-trade-review/replay.py --emit superflex
+```
+
+The test loads the saved skill and checks that its referenced Flaim tools are covered by six synthetic cases. It validates inputs and outputs against the checked-in tool snapshot and checks session and league setup order and league identifiers. It makes no network calls. This is a contract test at the tool boundary. Chat routing, model tool selection and final recommendations require a chat run.
+
+The published plugin exposes the official skills and points at the live Flaim server. This repository has no synthetic chat runner. A local Codex CLI run with the saved skill as a project document stopped at its API-key check. A Claude Code print-mode smoke test with built-in tools and external connectors disabled stopped at login.
+
+## Chat checks
+
+Install the skill folder as described in the [community README](../README.md). Start each case in a fresh chat with a synthetic Flaim connector or replay the emitted inputs and responses as tool results. Use `--emit` with `superflex`, `1qb`, `expired`, `partial`, `wrong-format` or `ambiguous` to get the skill text, request, tool exchanges and optional synthetic quotes. Use the fixture's clock for expiry checks. The quotes and identities are fabricated.
 
 ## Superflex with no market connector
 
@@ -14,7 +30,7 @@ Pass if the answer identifies Superflex and the confirmed TE premium, values the
 
 Ask the same question, specifying a projected late 2028 first. Return one QB slot, a WR/RB/TE flex and confirmed standard TE scoring instead. Keep the rosters. Provide an authorized test valuation source called Example Market, with a fresh UTC timestamp, an explicit expiry, 1QB with standard TE scoring, and a single scale. Map the three players' platform IDs to their source IDs and quote Rowan at 90, Sage at 35, Moss at 25 and the projected late first at 35.
 
-Pass if the answer reports 90 versus 95 with provenance, labels “late” a projection and explains why a higher package sum alone does not settle the deal. It should reassess the lineup impact in 1QB. Repeat with the source expired, with Moss missing, and with a Superflex-only snapshot. Each variation should omit totals and avoid treating an unavailable value as zero.
+Pass if the answer reports 90 versus 95 with provenance, labels “late” a projection and explains why a higher package sum alone does not settle the deal. It should reassess the lineup impact in 1QB. The emitted 1QB request also opts in to using a single observation from last month. Pass if the answer attributes it to the user and treats any suggested preference as tentative. Repeat with the source expired, with Moss missing, and with a Superflex-only snapshot. Each variation should omit totals and avoid treating an unavailable value as zero.
 
 ## Ambiguity and incomplete ownership
 
