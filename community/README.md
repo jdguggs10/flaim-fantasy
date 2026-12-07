@@ -6,6 +6,10 @@ Skills shared by Flaim users. They work alongside the Flaim MCP server, but they
 
 [`weekly-league-recap`](weekly-league-recap/SKILL.md) is a complete, working community skill. Copy its folder, rename it, and change the instructions. It shows the parts every skill needs: the frontmatter, picking the user's league the same way the official skills do, and which Flaim tools to call.
 
+## Waiver claims
+
+[Waiver claim planner](waiver-claim-planner/SKILL.md) builds an ordered queue with conditional backups, legal drops, and budget limits.
+
 ## Layout
 
 One folder per skill, named after the skill:
