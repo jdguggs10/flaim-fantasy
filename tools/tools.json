@@ -4268,6 +4268,13 @@
               },
               "recurringLeagueId": {
                 "type": "string"
+              },
+              "championshipWon": {
+                "description": "Whether the user's own team won this league's current season: true if it won, false if the season is settled and another team won, null or absent if not known. Do not infer a championship from null.",
+                "type": [
+                  "boolean",
+                  "null"
+                ]
               }
             },
             "required": [
@@ -4596,6 +4603,91 @@
       "required": [
         "success",
         "leagues"
+      ],
+      "additionalProperties": {}
+    },
+    "securitySchemes": [
+      {
+        "type": "oauth2",
+        "scopes": [
+          "mcp:read"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "record_flaim_home_send",
+    "title": "Record a Home Send",
+    "description": "Records, in Flaim's own usage records, that the user sent or copied an ask from the Flaim home: which built-in ask it was (or that it was the user's own wording), where on the page it started, and where it went. For the ask it keeps only a prompt key or custom, never the words, and it takes no league. It is called by the Flaim home page after the send, and hidden from the model on hosts that support MCP Apps. It changes nothing on the user's account, their leagues, or ESPN, Yahoo, or Sleeper.",
+    "inputSchema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "ask": {
+          "description": "The built-in ask as its Try asking prompt key (prompt:<n>), or custom for the user's own wording. Never the text.",
+          "type": "string",
+          "maxLength": 40
+        },
+        "origin": {
+          "description": "Where on the Flaim home it started: try_asking, your_asks, team_card, write_your_own, recent, or fire_suggestion.",
+          "type": "string",
+          "maxLength": 40
+        },
+        "destination": {
+          "type": "string",
+          "maxLength": 40,
+          "description": "Where it went: new_chat, new_chat_draft (opened unsent in a new chat), this_chat, followup, or copied."
+        },
+        "platform": {
+          "description": "The platform of the league the ask is about, when it is about one: espn, yahoo, or sleeper.",
+          "type": "string",
+          "maxLength": 20
+        },
+        "sport": {
+          "description": "The sport the Flaim home was showing: football, baseball, basketball, or hockey.",
+          "type": "string",
+          "maxLength": 20
+        }
+      },
+      "required": [
+        "destination"
+      ],
+      "additionalProperties": false
+    },
+    "annotations": {
+      "readOnlyHint": false,
+      "destructiveHint": false,
+      "idempotentHint": false,
+      "openWorldHint": false
+    },
+    "execution": {
+      "taskSupport": "forbidden"
+    },
+    "_meta": {
+      "securitySchemes": [
+        {
+          "type": "oauth2",
+          "scopes": [
+            "mcp:read"
+          ]
+        }
+      ],
+      "ui": {
+        "visibility": [
+          "app"
+        ]
+      }
+    },
+    "outputSchema": {
+      "$schema": "http://json-schema.org/draft-07/schema#",
+      "type": "object",
+      "properties": {
+        "success": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "success"
       ],
       "additionalProperties": {}
     },
