@@ -1,6 +1,6 @@
 # Flaim Fantasy
 
-Flaim Fantasy connects your ESPN, Yahoo and Sleeper fantasy leagues to ChatGPT and Claude, so you can ask about your actual team. "Who should I start this week?" "Is this trade fair?" "What's on the waiver wire?" The AI answers with your real league in front of it.
+Flaim Fantasy connects your ESPN, Yahoo and Sleeper fantasy leagues to ChatGPT, Claude and Perplexity Computer, so you can ask about your actual team. "Who should I start this week?" "Is this trade fair?" "What's on the waiver wire?" The AI answers with your real league in front of it.
 
 Flaim reads your leagues but never changes them. It can't set lineups, add or drop players, make trades or change settings. It's free, and it isn't affiliated with ESPN, Yahoo or Sleeper.
 
@@ -12,8 +12,8 @@ This application uses fantasy data provided by Yahoo Fantasy.
 
 ## Get started
 
-1. **Connect your leagues** at [flaim.app](https://flaim.app). ESPN connects through the Flaim Chrome extension, Yahoo through Yahoo sign-in, and Sleeper by username.
-2. **Open Flaim Fantasy** in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_69a8f78087e081919e52cacacf00ff36) or [Claude](https://claude.ai/directory/connectors/f1a5b6a4-1f5b-470c-af23-71fc7ab13754) and ask about your team.
+1. **Connect your leagues** at [flaim.app](https://flaim.app). ESPN connects through the Flaim Chrome extension on a computer, Yahoo through Yahoo sign-in, and Sleeper by username.
+2. **Connect your AI app.** Open Flaim Fantasy in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_69a8f78087e081919e52cacacf00ff36) or [Claude](https://claude.ai/directory/connectors/f1a5b6a4-1f5b-470c-af23-71fc7ab13754), or follow the [Perplexity Computer setup guide](https://flaim.app/docs/perplexity). Sign in with the same Flaim account and ask “What fantasy leagues do I have?”
 
 That's it.
 
