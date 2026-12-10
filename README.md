@@ -23,7 +23,7 @@ That's it.
   <tr>
     <td align="center" width="33%"><strong>ChatGPT</strong><br>Ask about the team you actually manage</td>
     <td align="center" width="33%"><strong>Claude</strong><br>See what is happening across your league</td>
-    <td align="center" width="33%"><strong>Perplexity Computer</strong><br>Bring your league into your research</td>
+    <td align="center" width="33%"><strong>Perplexity</strong><br>Bring your league into your research</td>
   </tr>
   <tr>
     <td align="center"><img src="media/homepage-chatgpt-team-status-20260815.png" width="240" alt="ChatGPT answering How is my team doing? with Flaim Fantasy using a connected ESPN baseball league."></td>
