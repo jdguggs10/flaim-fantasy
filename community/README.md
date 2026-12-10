@@ -10,6 +10,10 @@ Skills shared by Flaim users. They work alongside the Flaim MCP server, but they
 
 [Dynasty trade review](dynasty-trade-review/SKILL.md) uses Flaim league settings, rosters and pick context to assess a deal. It links to KeepTradeCut for a manual market cross-check.
 
+## Waiver claims
+
+[Waiver claim planner](waiver-claim-planner/SKILL.md) builds an ordered queue with conditional backups, legal drops, and budget limits.
+
 ## Layout
 
 One folder per skill, named after the skill:
