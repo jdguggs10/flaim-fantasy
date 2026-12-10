@@ -37,6 +37,23 @@ def briefing(now, user, opponent, players, *, final=False, complete=True):
     }
 
 
+def provider_brief(now, platform, matchup, home_players, away_players, *,
+                   matchup_week, roster_weeks, lineup_complete=(True, True)):
+    """Fixture adapter for score selection and aligned starter evidence."""
+    home, away = matchup.get("home"), matchup.get("away")
+    if not home or not away:
+        return {"matchup_unverified": True}
+    score = "currentPoints" if platform == "espn" else "points"
+    home_week, away_week = roster_weeks
+    final = matchup.get("status") == "final"
+    players = (home_players if home_week == matchup_week else []) + (
+        away_players if away_week == matchup_week else [])
+    return briefing(
+        now, home.get(score), away.get(score), players, final=final,
+        complete=all(lineup_complete) and home_week == away_week == matchup_week,
+    )
+
+
 def stamp(day, hour):
     return datetime(2026, 12, day, hour, tzinfo=timezone.utc)
 
@@ -97,6 +114,54 @@ class SweatCheckTests(unittest.TestCase):
     def test_confirmed_final_short_circuits(self):
         self.assertEqual(briefing(self.now, "90", "100", [], final=True),
                          {"final": True})
+
+    def test_espn_prefers_current_over_zero_final_totals(self):
+        fixture = {"home": {"currentPoints": "90", "totalPoints": 0},
+                   "away": {"currentPoints": "100", "totalPoints": 0}}
+        result = provider_brief(self.now, "espn", fixture, [], [],
+                                matchup_week=14, roster_weeks=(14, 14))
+        self.assertEqual(result["net_to_tie"], Decimal("10"))
+
+    def test_yahoo_actuals_and_selected_starters(self):
+        fixture = {"home": {"points": "92.5", "projectedPoints": 130},
+                   "away": {"points": "100", "liveProjectedPoints": 118}}
+        bench = Player("user", "Bench eligible at FLEX", False, self.early, "scheduled")
+        starter = Player("opponent", "RB", True, self.late, "scheduled")
+        result = provider_brief(self.now, "yahoo", fixture, [bench], [starter],
+                                matchup_week=14, roster_weeks=(14, 14))
+        self.assertEqual(result["net_to_tie"], Decimal("7.5"))
+        self.assertEqual(result["in_window"], ("RB",))
+
+    def test_yahoo_missing_score_is_not_replaced_by_projection(self):
+        fixture = {"home": {"points": 0}, "away": {"projectedPoints": 99}}
+        result = provider_brief(self.now, "yahoo", fixture, [], [],
+                                matchup_week=14, roster_weeks=(14, 14),
+                                lineup_complete=(True, False))
+        self.assertIsNone(result["net_to_tie"])
+        self.assertTrue(result["partial"])
+        self.assertFalse(result["opponent_done"])
+
+    def test_sleeper_in_progress_week_precedes_real_kickoff(self):
+        fixture = {"status": "in_progress", "home": {"points": 0}, "away": {"points": 0}}
+        starter = Player("user", "K", True, self.monday, "scheduled")
+        result = provider_brief(self.now, "sleeper", fixture, [starter], [],
+                                matchup_week=14, roster_weeks=(14, 14))
+        self.assertEqual(result["net_to_tie"], Decimal("0"))
+        self.assertEqual(result["in_window"], ("K",))
+        self.assertEqual(result["live"], ())
+
+    def test_sleeper_unpaired_and_week_rollover_stay_partial(self):
+        unpaired = {"home": {"points": 0}, "away": None}
+        self.assertEqual(provider_brief(self.now, "sleeper", unpaired, [], [],
+                                        matchup_week=15, roster_weeks=(14, 14)),
+                         {"matchup_unverified": True})
+        paired = {"home": {"points": 0}, "away": {"points": 0}}
+        stale = Player("opponent", "Old starter", True, self.early, "scheduled")
+        result = provider_brief(self.now, "sleeper", paired, [], [stale],
+                                matchup_week=15, roster_weeks=(15, 14))
+        self.assertIsNone(result["window"])
+        self.assertTrue(result["partial"])
+        self.assertFalse(result["opponent_done"])
 
 
 if __name__ == "__main__":

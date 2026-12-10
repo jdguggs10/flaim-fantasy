@@ -16,7 +16,7 @@ Skills shared by Flaim users. They work alongside the Flaim MCP server, but they
 
 ## Pregame matchup
 
-[Sweat Check](sweat-check/SKILL.md) explains what would swing an ESPN matchup in the next relevant NFL kickoff window.
+[Sweat Check](sweat-check/SKILL.md) explains what would swing an ESPN, Yahoo, or Sleeper matchup in the next relevant NFL kickoff window.
 
 ## Layout
 
