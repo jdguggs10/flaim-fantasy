@@ -6,6 +6,10 @@ Skills shared by Flaim users. They work alongside the Flaim MCP server, but they
 
 [`weekly-league-recap`](weekly-league-recap/SKILL.md) is a complete, working community skill. Copy its folder, rename it, and change the instructions. It shows the parts every skill needs: the frontmatter, picking the user's league the same way the official skills do, and which Flaim tools to call.
 
+## Dynasty trades
+
+[Dynasty trade review](dynasty-trade-review/SKILL.md) uses Flaim league settings, rosters and pick context to assess a deal. It links to KeepTradeCut for a manual market cross-check.
+
 ## Layout
 
 One folder per skill, named after the skill:
