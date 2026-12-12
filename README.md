@@ -7,7 +7,7 @@ Flaim reads your leagues but never changes them. It can't set lineups, add or dr
 This application uses fantasy data provided by Yahoo Fantasy.
 
 <p align="center">
-  <img src="media/connected-leagues-widget-2026.png" width="360" alt="Flaim showing connected ESPN, Yahoo, and Sleeper fantasy football leagues in ChatGPT.">
+  <img src="media/flaim-widget-light-20261210.png" width="360" alt="The Flaim card listing connected ESPN, Yahoo and Sleeper fantasy leagues, with an Open Home button.">
 </p>
 
 ## Get started
@@ -26,9 +26,9 @@ That's it.
     <td align="center" width="33%"><strong>Perplexity</strong><br>Bring your league into your research</td>
   </tr>
   <tr>
-    <td align="center"><img src="media/homepage-chatgpt-team-status-20260815.png" width="240" alt="ChatGPT answering How is my team doing? with Flaim Fantasy using a connected ESPN baseball league."></td>
-    <td align="center"><img src="media/homepage-claude-matchup-status-20260815.png" width="240" alt="Claude showing a Flaim Fantasy answer about the status of a connected ESPN baseball matchup."></td>
-    <td align="center"><img src="media/homepage-perplexity-best-team-20260815.png" width="240" alt="Perplexity answering Who has the best team? with Flaim Fantasy using a connected ESPN baseball league."></td>
+    <td align="center"><img src="media/homepage-chatgpt-league-count-20261211.png" width="240" alt="ChatGPT on a phone showing the Flaim card of connected leagues and the answer that the user has 11 connected fantasy leagues across four sports and three platforms."></td>
+    <td align="center"><img src="media/homepage-claude-waiver-wire-20261211.png" width="240" alt="Claude on a phone answering a waiver wire question for a connected Sleeper basketball league, recommending one pickup and explaining how the league's scoring changes who is worth adding."></td>
+    <td align="center"><img src="media/homepage-perplexity-starter-check-20261211.png" width="240" alt="Perplexity Computer on a phone answering which starter on a connected ESPN football team deserves a second look, with the team's projected points and the weakest starter."></td>
   </tr>
 </table>
 
