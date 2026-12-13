@@ -7,7 +7,7 @@ Flaim reads your leagues but never changes them. It can't set lineups, add or dr
 This application uses fantasy data provided by Yahoo Fantasy.
 
 <p align="center">
-  <img src="media/flaim-widget-light-20261212.png" width="360" alt="The Flaim card listing connected ESPN and Yahoo fantasy leagues grouped by sport, with an Open Home button.">
+  <img src="media/flaim-widget-light-20261212.png" width="360" alt="The Flaim card listing connected ESPN, Yahoo and Sleeper fantasy leagues grouped by sport, with an Open Home button.">
 </p>
 
 ## Get started
