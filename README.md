@@ -26,7 +26,7 @@ That's it.
     <td align="center" width="33%"><strong>Perplexity</strong><br>Bring your league into your research</td>
   </tr>
   <tr>
-    <td align="center"><img src="media/homepage-chatgpt-league-count-20261211.png" width="240" alt="ChatGPT on a phone showing the Flaim card of connected leagues and the answer that the user has 11 connected fantasy leagues across four sports and three platforms."></td>
+    <td align="center"><img src="media/homepage-chatgpt-league-count-example-20261213.png" width="240" alt="ChatGPT on a phone showing the Flaim card with example leagues and the answer that the user has 11 connected fantasy leagues across four sports and three platforms."></td>
     <td align="center"><img src="media/homepage-claude-waiver-wire-20261211.png" width="240" alt="Claude on a phone answering a waiver wire question for a connected Sleeper basketball league, recommending one pickup and explaining how the league's scoring changes who is worth adding."></td>
     <td align="center"><img src="media/homepage-perplexity-starter-check-20261211.png" width="240" alt="Perplexity Computer on a phone answering which starter on a connected ESPN football team deserves a second look, with the team's projected points and the weakest starter."></td>
   </tr>
