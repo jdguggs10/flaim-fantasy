@@ -6,4 +6,10 @@ Connect your leagues at [flaim.app](https://flaim.app), then sign in to the Flai
 
 Flaim is free and isn't affiliated with ESPN, Yahoo, or Sleeper. This application uses fantasy data provided by Yahoo Fantasy.
 
+## Try these questions
+
+- “How is my fantasy football matchup going, who’s left to play on each side, and what could swing the result?”
+- “Summarize roster moves in my league over the last seven days. Tell me if the available history doesn’t cover the whole week or might be missing moves.”
+- “Who should I start at flex this week? Use my league’s scoring and lineup rules and explain your pick.”
+
 For help, visit [Flaim support](https://flaim.app/support). See [LICENSE](LICENSE) for license terms.
