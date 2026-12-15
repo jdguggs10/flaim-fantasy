@@ -13,9 +13,11 @@ This application uses fantasy data provided by Yahoo Fantasy.
 ## Get started
 
 1. **Connect your leagues** at [flaim.app](https://flaim.app). ESPN connects through the Flaim Chrome extension on a computer, Yahoo through Yahoo sign-in, and Sleeper by username.
-2. **Connect your AI app.** Open Flaim Fantasy in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_69a8f78087e081919e52cacacf00ff36) or [Claude](https://claude.ai/plugins/id/dcd5fdc4-2831-4c09-b084-f84508b7a9c8%40anthropic-plugin-directory?via=directory), or follow the [Perplexity Computer setup guide](https://flaim.app/docs/perplexity). Sign in with the same Flaim account and ask “What fantasy leagues do I have?”
+2. **Connect your AI app.** Open Flaim Fantasy in [ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_69a8f78087e081919e52cacacf00ff36) or [Claude](https://claude.ai/plugins/id/dcd5fdc4-2831-4c09-b084-f84508b7a9c8%40anthropic-plugin-directory?via=directory), or follow the [Perplexity Computer setup guide](https://flaim.app/docs/perplexity).
 
-In Claude, choose **Add** on the **Connector & skills** listing for lineup advice, matchup analysis and league activity summaries. You can keep your [standalone connector](https://claude.ai/directory/connectors/f1a5b6a4-1f5b-470c-af23-71fc7ab13754) if you already use it.
+   In Claude, choose **Add** on the **Connector & skills** listing for lineup advice, matchup analysis and league activity summaries. You can keep your [standalone connector](https://claude.ai/directory/connectors/f1a5b6a4-1f5b-470c-af23-71fc7ab13754) if you already use it.
+
+3. Sign in with the same Flaim account and ask “What fantasy leagues do I have?”
 
 ## See it in action
 
