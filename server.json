@@ -3,8 +3,22 @@
   "name": "app.flaim/mcp",
   "title": "Flaim Fantasy",
   "description": "Fantasy analysis for your ESPN, Yahoo, and Sleeper leagues. Reads your leagues, never changes them.",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "websiteUrl": "https://flaim.app",
+  "icons": [
+    {
+      "src": "https://flaim.app/icon-light.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"],
+      "theme": "light"
+    },
+    {
+      "src": "https://flaim.app/icon-dark.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"],
+      "theme": "dark"
+    }
+  ],
   "repository": {
     "url": "https://github.com/jdguggs10/flaim-fantasy",
     "source": "github"
