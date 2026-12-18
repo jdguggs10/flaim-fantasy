@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://flaim.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="media/flaim-fantasy-logo-white.png">
+      <img src="media/flaim-fantasy-logo.png" width="128" alt="Flaim Fantasy logo, a black-and-white flaming baseball">
+    </picture>
+  </a>
+</p>
+
 # Flaim Fantasy
 
 Flaim Fantasy connects your ESPN, Yahoo and Sleeper fantasy leagues to ChatGPT, Claude and Perplexity Computer, so you can ask about your actual team. "Who should I start this week?" "Is this trade fair?" "What's on the waiver wire?" The AI answers with your real league in front of it.
