@@ -14,6 +14,10 @@ Skills shared by Flaim users. They work alongside the Flaim MCP server, but they
 
 [Waiver claim planner](waiver-claim-planner/SKILL.md) builds an ordered queue with conditional backups, legal drops, and budget limits.
 
+## Pregame matchup
+
+[Sweat Check](sweat-check/SKILL.md) explains what would swing an ESPN, Yahoo, or Sleeper matchup in the next relevant NFL kickoff window.
+
 ## Layout
 
 One folder per skill, named after the skill:
