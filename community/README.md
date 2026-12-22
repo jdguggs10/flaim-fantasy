@@ -18,6 +18,10 @@ Skills shared by Flaim users. They work alongside the Flaim MCP server, but they
 
 [Sweat Check](sweat-check/SKILL.md) explains what would swing an ESPN, Yahoo, or Sleeper matchup in the next relevant NFL kickoff window.
 
+## Roster health
+
+[Roster Health Check](roster-health-check/SKILL.md) gives one concise, read-only brief of the user's own ESPN, Yahoo, or Sleeper roster's injury risks, verified return timelines, and lineup slots that need attention.
+
 ## Layout
 
 One folder per skill, named after the skill:
